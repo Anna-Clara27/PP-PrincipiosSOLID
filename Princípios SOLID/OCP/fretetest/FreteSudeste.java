@@ -1,0 +1,19 @@
+/*
+ * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+ * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
+ */
+package com.mycompany.fretetest;
+
+/**
+ *
+ * @author Anna
+ */
+//Responsabilidade: Calcular o frete apenas da região Sudeste
+
+public class FreteSudeste implements Frete{
+    
+     @Override
+    public double calcular(double peso) {
+        return peso * 0.8; 
+    } 
+}
